@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body,
+html,
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Full screen map */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Floating Control Panel */
+.control-panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 350px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  z-index: 1000; /* Stays above the map */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.control-panel h2 {
+  color: #1a1a1a;
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+}
+
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  background: white;
+}
+
+select:focus {
+  border-color: #4caf50;
+}
+
+.calc-btn {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+.calc-btn:hover {
+  background: #4caf50;
+}
+
+.calc-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.stats {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  margin-top: 8px;
+}
